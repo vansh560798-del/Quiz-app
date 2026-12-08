@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDev Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>WebDev Quiz</h1>
+            <p>Test your HTML, CSS & JavaScript skills</p>
+        </div>
+
+        <div id="quiz-box">
+            <div class="top-info">
+                <span id="question-number">Question 1 / 20</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-bg">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="timer-info">
+                <span>Question Time: <b id="question-timer">15</b>s</span>
+                <span>Total Time: <b id="total-timer">05:00</b></span>
+            </div>
+
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" onclick="nextQuestion()" disabled>
+                Next Question →
+            </button>
+        </div>
+
+        <div id="result-box" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <h1 id="final-score">0 / 20</h1>
+            <p id="result-message"></p>
+            <button onclick="restartQuiz()">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
