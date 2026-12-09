@@ -32,6 +32,10 @@ Quiz-Project/
 └── README.md
 ```
 
+##Video of the project
+
+https://drive.google.com/drive/folders/1Utq468EQaeblTxQ9gfhrUcr6rmVROrSq?usp=sharing
+
 ## How to Run the Project
 
 1. Download or extract the project folder.
